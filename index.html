@@ -742,7 +742,7 @@ html[lang="en"] .nav-bar .lang [data-lang="en"], html[lang="mn"] .nav-bar .lang 
     <div class="stat"><strong><span data-count="9">9</span></strong><span data-mn="төслийг хоосон repo-оос ашиглалтад гаргасан">projects taken from an empty repo to a live URL</span></div>
     <div class="stat"><strong><span data-count="8">8</span></strong><span data-mn="үндсэн хэрэгсэл, бүх давхаргад ашигладаг">core tools, used across the whole stack</span></div>
     <div class="stat"><strong><span data-gh-total>—</span></strong><span data-mn="сүүлийн нэг жилийн GitHub contribution">GitHub contributions in the last year</span></div>
-    <div class="stat"><strong><span data-count="243">243</span></strong><span data-mn="автомат тест NomNom, Tögrög Wallet, Help Bot-д CI дээр ажилладаг">automated tests running in CI across NomNom, Tögrög Wallet and the help bot</span></div>
+    <div class="stat"><strong><span data-count="266">266</span></strong><span data-mn="автомат тест NomNom, Tögrög Wallet, Help Bot-д CI дээр ажилладаг">automated tests running in CI across NomNom, Tögrög Wallet and the help bot</span></div>
   </div>
 
   <div class="xp" data-reveal>
@@ -1410,7 +1410,7 @@ function liveFlower(cv) {
 const PROJECTS = [
   { name: 'Tögrög Wallet', short: 'togrog-wallet', kind: 'wallet', seed: 21, tone: 'night', repo: 'BaskaLemon/togrog-wallet', tags: ['NestJS', 'Prisma', 'PostgreSQL', 'Next.js', 'Expo', 'Solo build'],
     desc: 'Digital wallet for Mongolian tögrög: web app, Android app and one API.', descMn: 'Монгол төгрөгийн цахим түрийвч: веб апп, Android апп, нэг API.',
-    hi: 'Transfers lock both accounts and write a double-entry ledger, so 25 transfers fired at once from one balance never overspend it. Retries are idempotent, refresh tokens rotate, and every money move is audited. 96 tests run in CI.', hiMn: 'Шилжүүлэг бүр хоёр дансыг түгжиж, давхар бичилтийн бүртгэл хөтөлдөг тул нэг үлдэгдлээс зэрэг 25 шилжүүлэг хийхэд ч хэтрэхгүй. Давтан илгээсэн хүсэлт давхардахгүй, refresh token эргэлддэг, мөнгөний хөдөлгөөн бүр аудитад бичигдэнэ. 96 тест CI дээр ажилладаг.' },
+    hi: 'Transfers lock both accounts and write a double-entry ledger, so 25 transfers fired at once from one balance never overspend it. Retries are idempotent, large transfers ask for the password again, and every money move is audited. 119 tests run in CI.', hiMn: 'Шилжүүлэг бүр хоёр дансыг түгжиж, давхар бичилтийн бүртгэл хөтөлдөг тул нэг үлдэгдлээс зэрэг 25 шилжүүлэг хийхэд ч хэтрэхгүй. Давтан илгээсэн хүсэлт давхардахгүй, их дүнтэй шилжүүлэгт нууц үгээ дахин асуудаг, мөнгөний хөдөлгөөн бүр аудитад бичигдэнэ. 119 тест CI дээр ажилладаг.' },
   { name: 'Tögrög Help Bot', short: 'togrog-help-bot', kind: 'helpbot', seed: 22, tone: 'sage', repo: 'BaskaLemon/togrog-help-bot', tags: ['Python', 'FastAPI', 'Claude API', 'Next.js', 'Solo build'],
     desc: 'Help-centre assistant that answers from the docs, with sources.', descMn: 'Тусламжийн нийтлэлээс эх сурвалжтай нь хариулдаг туслах бот.',
     hi: 'Says "I don\'t know" instead of guessing. Search accuracy is a test: 29 real questions, 86% answered by the right section first, 97% in the top three, checked on every push. English and Mongolian.', hiMn: 'Мэдэхгүй зүйлээ таахгүй, "мэдэхгүй" гэж хэлдэг. Хайлтын нарийвчлал тест болж CI дээр шалгагддаг: 29 бодит асуултын 86%-д зөв хэсгийг эхэнд, 97%-д эхний гуравт олдог. Англи, монгол хэлээр.' },

@@ -296,6 +296,8 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 .pcard-top em { font-style: normal; opacity: .55; }
 .live { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 10px; border-radius: 999px; background: var(--color-accent-2-100); color: var(--color-accent-2-800); letter-spacing: .06em; }
 .night .live { background: rgba(174, 191, 146, .16); color: var(--color-accent-2-300); }
+.live.src { padding-left: 12px; background: rgba(47, 58, 90, .1); color: #2f3a5a; }
+.night .live.src { background: rgba(201, 210, 230, .14); color: #c9d2e6; }
 .pcard h3 { margin-top: auto; padding-top: 16px; font-size: clamp(27px, 3.3vw, 48px); line-height: .98; letter-spacing: -.03em; }
 .pcard-desc { margin-top: 10px; font-size: clamp(15px, 1.15vw, 17px); line-height: 1.45; color: var(--c-mute); max-width: 36ch; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 14px 0 0; padding: 0; }
@@ -694,7 +696,7 @@ html[lang="en"] .nav-bar .lang [data-lang="en"], html[lang="mn"] .nav-bar .lang 
           <div><dt data-mn="Мэргэжил">Role</dt><dd data-mn="Full Stack хөгжүүлэгч">Full Stack Developer</dd></div>
           <div><dt data-mn="Байршил">Based in</dt><dd data-mn="Улаанбаатар, Монгол">Ulaanbaatar, Mongolia</dd></div>
           <div><dt data-mn="Технологи">Works in</dt><dd>JavaScript · TypeScript</dd></div>
-          <div><dt data-mn="Гаргасан">Shipped</dt><dd data-mn="9 төсөл, бүгд идэвхтэй">9 projects, all live</dd></div>
+          <div><dt data-mn="Гаргасан">Shipped</dt><dd data-mn="11 төсөл, 9 нь идэвхтэй">11 projects, 9 live</dd></div>
         </dl>
         <a class="scroll-cue" href="#about" aria-label="Scroll to About"><em data-mn="Доош">Scroll</em><span aria-hidden="true">↓</span></a>
       </div>
@@ -740,7 +742,7 @@ html[lang="en"] .nav-bar .lang [data-lang="en"], html[lang="mn"] .nav-bar .lang 
     <div class="stat"><strong><span data-count="9">9</span></strong><span data-mn="төслийг хоосон repo-оос ашиглалтад гаргасан">projects taken from an empty repo to a live URL</span></div>
     <div class="stat"><strong><span data-count="8">8</span></strong><span data-mn="үндсэн хэрэгсэл, бүх давхаргад ашигладаг">core tools, used across the whole stack</span></div>
     <div class="stat"><strong><span data-gh-total>—</span></strong><span data-mn="сүүлийн нэг жилийн GitHub contribution">GitHub contributions in the last year</span></div>
-    <div class="stat"><strong><span data-count="100">100</span><sup>%</sup></strong><span data-mn="энэ хуудсан дээрх төслүүд production дээр ажиллаж байгаа">of the work on this page is running in production</span></div>
+    <div class="stat"><strong><span data-count="243">243</span></strong><span data-mn="автомат тест NomNom, Tögrög Wallet, Help Bot-д CI дээр ажилладаг">automated tests running in CI across NomNom, Tögrög Wallet and the help bot</span></div>
   </div>
 
   <div class="xp" data-reveal>
@@ -791,14 +793,16 @@ html[lang="en"] .nav-bar .lang [data-lang="en"], html[lang="mn"] .nav-bar .lang 
     <div class="eyebrow" data-reveal><b>02</b><span data-mn="Онцлох төслүүд">Selected work</span><i></i><span>2026</span></div>
     <div class="head-row" data-reveal>
       <div>
-        <h2 class="h-xl" data-mn="Есөн төсөл, <span class='mute'>есөн дүр зураг.</span>">Nine projects, <span class="mute">nine scenes.</span></h2>
-        <p class="lede" style="margin-top:16px" data-mn="Бүгд ажиллаж байгаа — аль нэгийг нь нээгээд өөрөө туршаад үзээрэй.">Each one is live — open any of them and use the real thing.</p>
+        <h2 class="h-xl" data-mn="Арван нэгэн төсөл, <span class='mute'>арван нэгэн дүр зураг.</span>">Eleven projects, <span class="mute">eleven scenes.</span></h2>
+        <p class="lede" style="margin-top:16px" data-mn="Ес нь ажиллаж байгаа тул нээгээд туршаад үзээрэй. Хамгийн шинэ хоёр нь тест, CI-тэй бүрэн эх кодтой.">Nine are live, so open any of them and use the real thing. The two newest come with full source, tests and CI.</p>
       </div>
       <a href="https://github.com/BaskaLemon" target="_blank" rel="noreferrer" class="btn btn-soft" data-mn="Бүх код GitHub дээр <span class='arr' aria-hidden='true'>↗</span>">All code on GitHub <span class="arr" aria-hidden="true">↗</span></a>
     </div>
     <div class="stack" data-stack>
       <noscript>
         <ul>
+          <li><a href="https://github.com/BaskaLemon/togrog-wallet">Tögrög Wallet</a> — digital wallet for Mongolian tögrög: web app, Android app and one API.</li>
+          <li><a href="https://github.com/BaskaLemon/togrog-help-bot">Tögrög Help Bot</a> — help-centre assistant that answers from the docs, with sources.</li>
           <li><a href="https://lucky-mars.vercel.app/">Junior Astronaut 3D</a> — 3D Mars outpost game for kids, built for NASA Space Apps Challenge 2026.</li>
           <li><a href="https://kizz-project.vercel.app/">KIZZ</a> — turns notes into AI quizzes you play live with friends.</li>
           <li><a href="https://pinequest-s5-episode-2-team-4.vercel.app/">LevelUp</a> — helps students close their math gaps at their own pace.</li>
@@ -843,7 +847,7 @@ html[lang="en"] .nav-bar .lang [data-lang="en"], html[lang="mn"] .nav-bar .lang 
     <div class="feature-text">
       <span class="feature-ico g"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
       <h3 data-mn="Гаргасан, тасралтгүй ажиллаж байгаа">Shipped, and staying up</h3>
-      <p data-mn="Нэвтрэлт, session, хамгаалагдсан route, production deploy. Энэ хуудсан дээрх төсөл бүр яг одоо ажиллаж байгаа.">Auth, sessions, protected routes and production deploys. Every project on this page is running right now.</p>
+      <p data-mn="Нэвтрэлт, session, хамгаалагдсан route, production deploy. Энэ хуудсан дээрх deploy хийсэн төсөл бүр яг одоо ажиллаж байгаа.">Auth, sessions, protected routes and production deploys. Every deployed project on this page is running right now.</p>
     </div>
     <div class="ship">
       <div class="deploy lift">
@@ -1284,13 +1288,51 @@ function mapArt(g, W, H, r) {
   rect(0, 0, W, 1, '#d9c9ad'); rect(0, H - 1, W, 1, '#d9c9ad'); rect(0, 0, 1, H, '#d9c9ad'); rect(W - 1, 0, 1, H, '#d9c9ad');
 }
 
+function wallet(g, W, H, r) {
+  const { rect, disc, ell, rrect, text, line } = g;
+  g.grad(0, 0, W, 78, ['#2f3a5a', '#3f4f72', '#5c6a8a', '#8a8fa8']);
+  for (let i = 0; i < 30; i++) rect(r() * W, r() * 40, 1, 1, '#c9d2e6');
+  g.grad(0, 78, W, H - 78, ['#c9b79a', '#b8a383', '#a08c6e']);
+  ell(80, 112, 66, 5, '#8a775c');
+  const phone = (x, y, bal, c) => {
+    rrect(x, y, 40, 70, 5, '#1d1b2b'); rrect(x + 3, y + 5, 34, 58, 3, '#f8f1e4');
+    rect(x + 16, y + 2, 8, 1, '#4a4660');
+    rrect(x + 6, y + 9, 28, 16, 2, c); text(bal, x + 9, y + 14, '#fffaf1');
+    for (let k = 0; k < 4; k++) { rect(x + 7, y + 30 + k * 7, 3, 3, k % 2 ? '#c2613a' : '#4f9a5a'); rect(x + 12, y + 31 + k * 7, 14 - k * 2, 1, '#6b5a48'); rect(x + 28, y + 31 + k * 7, 5, 1, '#a8977f'); }
+  };
+  phone(10, 22, '900', '#4f9a5a'); phone(110, 22, '100', '#3f7cc4');
+  for (let i = 0; i < 3; i++) { const y = 46 + i * 8, x0 = 56 + i * 3; line(x0, y, 102 - i * 3, y, '#f6c26b'); rect(99 - i * 3, y - 2, 1, 5, '#f6c26b'); rect(100 - i * 3, y - 1, 1, 3, '#f6c26b'); }
+  for (let i = 0; i < 5; i++) { const y = 104 - i * 3; ell(80, y, 9, 2.5, '#b8832a'); ell(80, y - 1, 9, 2.5, '#e0a93a'); }
+  ell(80, 91, 6, 1.5, '#f6cf6a');
+  rrect(64, 6, 32, 12, 3, '#1d1b2b'); rect(68, 9, 6, 6, '#7ad06a'); rect(70, 11, 2, 2, '#1d1b2b'); rect(77, 10, 15, 1, '#c9d2e6'); rect(77, 13, 10, 1, '#8a8fa8');
+}
+
+function helpbot(g, W, H, r) {
+  const { rect, disc, ell, rrect, text } = g;
+  g.grad(0, 0, W, H, ['#ebeedf', '#d5e3d6', '#bfd6cc']);
+  for (let i = 0; i < 40; i++) rect(r() * W, r() * H, 1, 1, '#d9e1d4');
+  rrect(8, 8, 98, 104, 6, '#2f2a40'); rrect(11, 11, 92, 98, 4, '#f8f1e4');
+  rect(11, 11, 92, 9, '#e3d8c6'); disc(17, 15, 1, '#c2613a'); disc(21, 15, 1, '#e0a93a'); disc(25, 15, 1, '#4f9a5a');
+  rrect(54, 25, 44, 13, 3, '#065f46'); rect(58, 30, 30, 1, '#d1fae5'); rect(58, 33, 22, 1, '#d1fae5');
+  rrect(16, 43, 60, 30, 3, '#fffaf1'); rect(16, 43, 60, 1, '#d6c9b3'); rect(20, 47, 20, 2, '#065f46');
+  for (let k = 0; k < 4; k++) rect(20, 52 + k * 4, 48 - k * 7, 1, '#6b5a48');
+  rrect(20, 77, 18, 6, 2, '#d1fae5'); rrect(41, 77, 22, 6, 2, '#d1fae5');
+  rrect(16, 95, 82, 10, 3, '#fffaf1'); rect(20, 99, 30, 1, '#a8977f'); rrect(86, 97, 10, 6, 2, '#065f46');
+  rrect(116, 40, 34, 30, 6, '#065f46'); rrect(120, 44, 26, 18, 4, '#d1fae5');
+  disc(127, 52, 2, '#1d1b2b'); disc(139, 52, 2, '#1d1b2b'); rect(130, 57, 6, 1, '#1d1b2b');
+  rect(132, 33, 2, 7, '#2f2a40'); disc(133, 32, 2, '#f6c26b');
+  rrect(112, 72, 42, 26, 5, '#047857'); rect(124, 80, 18, 10, '#d1fae5'); text('97', 126, 82, '#065f46');
+  rect(118, 98, 6, 10, '#2f2a40'); rect(142, 98, 6, 10, '#2f2a40');
+  ell(133, 110, 22, 3, '#a9c7c0');
+}
+
 function paint(cv) {
   const d = cv.dataset, W = cv.width, H = cv.height, ctx = cv.getContext('2d');
   ctx.clearRect(0, 0, W, H);
   const g = tools(ctx), r = rng(Number(d.seed) || 1), P = PAL[d.palette] || PAL.dawn, k = d.pixel;
   if (k === 'grass') { g.rect(0, 0, W, 2, P.ground); for (let x = 0; x < W; x++) { const len = Math.min(1 + Math.floor(r() * 4) + (r() < .18 ? 4 : 0), H - 2); g.rect(x, 2, 1, len, P.ground); if (r() < .5) g.rect(x, 1 + len, 1, 1, P.dark); } return; }
   if (k === 'dither') { ctx.fillStyle = d.color || P.sky[0]; for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (BAYER[y & 3][x & 3] < ((y + 1) / H) * 16) ctx.fillRect(x, y, 1, 1); return; }
-  const fn = { sunflower, food, scan, cinema, classroom, coffee, mars, quiz, pet, map: mapArt }[k];
+  const fn = { sunflower, food, scan, cinema, classroom, coffee, mars, quiz, pet, wallet, helpbot, map: mapArt }[k];
   if (fn) fn(g, W, H, r, P); else landscape(g, W, H, P, r, d);
 }
 
@@ -1366,31 +1408,37 @@ function liveFlower(cv) {
 
 /* Edit this list to add, remove or reorder projects. `kind` picks the pixel scene. */
 const PROJECTS = [
-  { n: '01', name: 'Junior Astronaut 3D', short: 'lucky-mars', kind: 'mars', seed: 17, tone: 'warm', host: 'lucky-mars.vercel.app', tags: ['Three.js', 'React', 'Hackathon', 'Team build'],
+  { name: 'Tögrög Wallet', short: 'togrog-wallet', kind: 'wallet', seed: 21, tone: 'night', repo: 'BaskaLemon/togrog-wallet', tags: ['NestJS', 'Prisma', 'PostgreSQL', 'Next.js', 'Expo', 'Solo build'],
+    desc: 'Digital wallet for Mongolian tögrög: web app, Android app and one API.', descMn: 'Монгол төгрөгийн цахим түрийвч: веб апп, Android апп, нэг API.',
+    hi: 'Transfers lock both accounts and write a double-entry ledger, so 25 transfers fired at once from one balance never overspend it. Retries are idempotent, refresh tokens rotate, and every money move is audited. 96 tests run in CI.', hiMn: 'Шилжүүлэг бүр хоёр дансыг түгжиж, давхар бичилтийн бүртгэл хөтөлдөг тул нэг үлдэгдлээс зэрэг 25 шилжүүлэг хийхэд ч хэтрэхгүй. Давтан илгээсэн хүсэлт давхардахгүй, refresh token эргэлддэг, мөнгөний хөдөлгөөн бүр аудитад бичигдэнэ. 96 тест CI дээр ажилладаг.' },
+  { name: 'Tögrög Help Bot', short: 'togrog-help-bot', kind: 'helpbot', seed: 22, tone: 'sage', repo: 'BaskaLemon/togrog-help-bot', tags: ['Python', 'FastAPI', 'Claude API', 'Next.js', 'Solo build'],
+    desc: 'Help-centre assistant that answers from the docs, with sources.', descMn: 'Тусламжийн нийтлэлээс эх сурвалжтай нь хариулдаг туслах бот.',
+    hi: 'Says "I don\'t know" instead of guessing. Search accuracy is a test: 29 real questions, 86% answered by the right section first, 97% in the top three, checked on every push. English and Mongolian.', hiMn: 'Мэдэхгүй зүйлээ таахгүй, "мэдэхгүй" гэж хэлдэг. Хайлтын нарийвчлал тест болж CI дээр шалгагддаг: 29 бодит асуултын 86%-д зөв хэсгийг эхэнд, 97%-д эхний гуравт олдог. Англи, монгол хэлээр.' },
+  { name: 'Junior Astronaut 3D', short: 'lucky-mars', kind: 'mars', seed: 17, tone: 'warm', host: 'lucky-mars.vercel.app', tags: ['Three.js', 'React', 'Hackathon', 'Team build'],
     desc: '3D browser game where kids run a Mars outpost.', descMn: 'Хүүхдүүд Ангараг дээрх баазыг удирддаг 3D хөтчийн тоглоом.',
     hi: 'Built with team LUCKY for NASA Space Apps Challenge 2026 and earned a Galactic Problem Solver certificate. Pulls real solar-flare data from NASA\'s DONKI API.', hiMn: 'NASA Space Apps Challenge 2026-д LUCKY багтай бүтээж, Galactic Problem Solver гэрчилгээ авсан. Нарны дэлбэрэлтийн бодит мэдээллийг NASA-гийн DONKI API-аас авдаг.' },
-  { n: '02', name: 'KIZZ', short: 'kizz', kind: 'quiz', seed: 18, tone: 'night', host: 'kizz-project.vercel.app', tags: ['Next.js', 'AI', 'Team build'],
+  { name: 'KIZZ', short: 'kizz', kind: 'quiz', seed: 18, tone: 'night', host: 'kizz-project.vercel.app', tags: ['Next.js', 'AI', 'Team build'],
     desc: 'Turns your notes into AI quizzes you play live with friends.', descMn: 'Тэмдэглэлээ AI-аар quiz болгож, найзуудтайгаа шууд тоглодог платформ.',
     hi: 'Built the classroom section: join codes, co-teachers, assignments, auto-graded quizzes and a gradebook with CSV export.', hiMn: 'Ангийн хэсгийг хийсэн: элсэх код, хамтран багшлах, даалгавар, quiz-ийн автомат дүгнэлт, CSV гаргалттай дүнгийн бүртгэл.' },
-  { n: '03', name: 'LevelUp', short: 'levelup', kind: 'pet', seed: 19, tone: 'sage', host: 'pinequest-s5-episode-2-team-4.vercel.app', tags: ['Next.js', 'Supabase', 'AI', 'Team build'],
+  { name: 'LevelUp', short: 'levelup', kind: 'pet', seed: 19, tone: 'sage', host: 'pinequest-s5-episode-2-team-4.vercel.app', tags: ['Next.js', 'Supabase', 'AI', 'Team build'],
     desc: 'Helps students close their math gaps at their own pace.', descMn: 'Сурагчдад математикийн ойлгоогүй сэдвээ өөрийн хурдаар нөхөхөд тусалдаг апп.',
     hi: 'Built for PineQuest S5 around UN SDG 4: a diagnostic test finds weak subtopics, an AI tutor guides without giving answers, and a pet levels up as each topic is mastered.', hiMn: 'PineQuest S5-д НҮБ-ын тогтвортой хөгжлийн 4-р зорилгын хүрээнд бүтээсэн: оношлох тест сул сэдвийг олж, AI туслах хариуг хэлэлгүйгээр чиглүүлж, сэдэв эзэмших бүрт тэжээвэр түвшин ахина.' },
-  { n: '04', name: 'NomNom', short: 'food-deli', kind: 'food', seed: 11, tone: 'warm', host: 'food-deli-seven.vercel.app', tags: ['Next.js', 'Auth', 'Solo build'],
+  { name: 'NomNom', short: 'food-deli', kind: 'food', seed: 11, tone: 'warm', host: 'food-deli-seven.vercel.app', tags: ['Next.js', 'Auth', 'Jest', 'Playwright', 'Solo build'],
     desc: 'Storefront with auth and category browsing.', descMn: 'Нэвтрэлттэй, ангиллаар нь хоол үзэх боломжтой онлайн дэлгүүр.',
-    hi: 'Built and deployed solo: category browsing, cart, checkout, sign-up, login and orders.', hiMn: 'Ангиллаар харах, сагс, төлбөр, бүртгэл, нэвтрэлт, захиалгын системийг бие даан ашиглалтад гаргасан.' },
-  { n: '05', name: 'ai-image-model', short: 'ai-image', kind: 'scan', seed: 12, tone: 'sage', host: 'ai-image-model-eta.vercel.app', tags: ['AI', 'React'],
+    hi: 'Built and deployed solo: cart, checkout, sign-up, login and orders. Then wrote 79 unit and 11 end-to-end tests with CI, which caught unprotected admin routes and client-set prices; both fixed.', hiMn: 'Сагс, төлбөр, бүртгэл, нэвтрэлт, захиалгыг бие даан хийж гаргасан. Дараа нь 79 unit, 11 end-to-end тест, CI нэмснээр хамгаалалтгүй админ route, клиентээс ирсэн үнэ зэрэг алдааг илрүүлж зассан.' },
+  { name: 'ai-image-model', short: 'ai-image', kind: 'scan', seed: 12, tone: 'sage', host: 'ai-image-model-eta.vercel.app', tags: ['AI', 'React'],
     desc: 'AI ingredient recognition from a photo.', descMn: 'Хоолны зургаас орцуудыг нь таньж жагсаадаг апп.',
     hi: 'Compressing each photo before upload cut the recognition response from 5s to 2s.', hiMn: 'Зургийг илгээхийн өмнө compress хийж, таних хариуг 5с-ээс 2с болгож хурдасгасан.' },
-  { n: '06', name: 'ClassPulse AI', short: 'classpulse', kind: 'classroom', seed: 16, tone: 'paper', host: 'classpulse-eosin.vercel.app', tags: ['AI', 'Next.js', 'Team build'],
+  { name: 'ClassPulse AI', short: 'classpulse', kind: 'classroom', seed: 16, tone: 'paper', host: 'classpulse-eosin.vercel.app', tags: ['AI', 'Next.js', 'Team build'],
     desc: 'Flags sleeping and phone-using students in real time.', descMn: 'Унтаж байгаа, утас ашиглаж байгаа сурагчдыг бодит цагт илрүүлдэг.',
     hi: 'Labelled 800 training images in 4 classes and improved the model\'s recognition by 90%.', hiMn: 'Сурагчдын зан төлөвийн 800 зургийг 4 ангиллаар тэмдэглэж, model-ийн таних чадварыг 90%-иар сайжруулсан.' },
-  { n: '07', name: 'BuyMeCoffee', short: 'coffee', kind: 'coffee', seed: 14, tone: 'gold', host: 'team-2-buy-me-coffee.vercel.app', tags: ['Team build'],
+  { name: 'BuyMeCoffee', short: 'coffee', kind: 'coffee', seed: 14, tone: 'gold', host: 'team-2-buy-me-coffee.vercel.app', tags: ['Team build'],
     desc: 'Creator tipping platform, built as a team.', descMn: 'Контент бүтээгчдэд дэмжлэг үзүүлэх платформ, багаар бүтээсэн.',
     hi: 'Built the creator profile page and donation flow. Caching profile data cut the page\'s API calls by 60%.', hiMn: 'Бүтээгчийн профайл хуудас, хандивын урсгалыг бүтээсэн. Профайлын өгөгдлийг кэшлэснээр API дуудалтыг 60%-иар бууруулсан.' },
-  { n: '08', name: 'Atlas — Minii Bolzoo', short: 'atlas', kind: 'map', seed: 15, tone: 'sage', host: 'react-app-9dqw.vercel.app', tags: ['Maps', 'React', 'Team build'],
+  { name: 'Atlas — Minii Bolzoo', short: 'atlas', kind: 'map', seed: 15, tone: 'sage', host: 'react-app-9dqw.vercel.app', tags: ['Maps', 'React', 'Team build'],
     desc: 'Mongolian date and activity planner with maps.', descMn: 'Монгол даяар очих газар санал болгож, өдрийн төлөвлөгөө гаргадаг газрын зурагтай апп.',
     hi: 'Added place search and directions. Clustering 21 map markers cut map render time by 50%.', hiMn: 'Байршил хайх, чиглэл гаргах боломжийг нэмж, 21 маркерыг бүлэглэснээр газрын зургийн зурагдах хугацааг 50%-иар бууруулсан.' },
-  { n: '09', name: 'Reel Pick', short: 'reel-pick', kind: 'cinema', seed: 13, tone: 'night', host: 'reel-pick-iota.vercel.app', tags: ['React', 'API'],
+  { name: 'Reel Pick', short: 'reel-pick', kind: 'cinema', seed: 13, tone: 'night', host: 'reel-pick-iota.vercel.app', tags: ['React', 'API'],
     desc: 'Picks what to watch by mood, genre and era.', descMn: 'Сэтгэл санаа, төрөл, он цагаар нь үзэх киног сонгож өгдөг.' }
 ];
 const TAG_MN = { 'Team build': 'Багийн төсөл', 'Hackathon': 'Хакатон', 'Solo build': 'Бие даасан', 'Maps': 'Газрын зураг', 'Auth': 'Нэвтрэлт' };
@@ -1576,17 +1624,24 @@ function renderContent() {
 
   const mn = s => (s ? ' data-mn="' + s + '"' : '');
   const stack = $('[data-stack]');
+  const pad = n => String(n).padStart(2, '0');
   if (stack) stack.innerHTML = PROJECTS.map((p, i) => {
-    const url = 'https://' + p.host + '/';
+    const live = !!p.host, url = live ? 'https://' + p.host + '/' : 'https://github.com/' + p.repo;
+    const badge = live
+      ? '<span class="live"><i class="dot"></i><span data-mn="Идэвхтэй">Live</span></span>'
+      : '<span class="live src"><span data-mn="Эх код">Source</span></span>';
+    const cta = live
+      ? '<a class="btn btn-primary" href="' + url + '" target="_blank" rel="noreferrer" data-mn="Сайт руу орох <span class=\'arr\' aria-hidden=\'true\'>↗</span>">Visit live site <span class="arr" aria-hidden="true">↗</span></a>'
+      : '<a class="btn btn-primary" href="' + url + '" target="_blank" rel="noreferrer" data-mn="Кодыг үзэх <span class=\'arr\' aria-hidden=\'true\'>↗</span>">Read the code <span class="arr" aria-hidden="true">↗</span></a>';
     return '<article class="pcard" style="--i:' + i + '"><div class="pcard-in ' + p.tone + '" data-spot>' +
       '<div class="pcard-info">' +
-        '<div class="pcard-top"><span class="pcard-n"><b>' + p.n + '</b><em>/ 0' + PROJECTS.length + '</em></span><span class="live"><i class="dot"></i><span data-mn="Идэвхтэй">Live</span></span></div>' +
+        '<div class="pcard-top"><span class="pcard-n"><b>' + pad(i + 1) + '</b><em>/ ' + pad(PROJECTS.length) + '</em></span>' + badge + '</div>' +
         '<h3>' + p.name + '</h3>' +
         '<p class="pcard-desc"' + mn(p.descMn) + '>' + p.desc + '</p>' +
         (p.hi ? '<p class="pcard-hi"' + mn(p.hiMn) + '>' + p.hi + '</p>' : '') +
         '<ul class="tags">' + p.tags.map(t => '<li' + mn(TAG_MN[t]) + '>' + t + '</li>').join('') + '</ul>' +
-        '<div class="pcard-cta"><a class="btn btn-primary" href="' + url + '" target="_blank" rel="noreferrer" data-mn="Сайт руу орох <span class=\'arr\' aria-hidden=\'true\'>↗</span>">Visit live site <span class="arr" aria-hidden="true">↗</span></a>' +
-        '<a class="host" href="' + url + '" target="_blank" rel="noreferrer">' + p.host + '</a></div>' +
+        '<div class="pcard-cta">' + cta +
+        '<a class="host" href="' + url + '" target="_blank" rel="noreferrer">' + (live ? p.host : 'github.com/' + p.repo) + '</a></div>' +
       '</div>' +
       '<a class="pcard-scene" href="' + url + '" target="_blank" rel="noreferrer" aria-label="Open ' + p.name + '" tabindex="-1">' +
         '<canvas data-pixel="' + p.kind + '" data-seed="' + p.seed + '" width="160" height="120"></canvas></a>' +
@@ -1594,7 +1649,7 @@ function renderContent() {
   }).join('');
 
   const deploys = $('[data-deploys]');
-  if (deploys) deploys.innerHTML = PROJECTS.map(p => '<a href="https://' + p.host + '/" target="_blank" rel="noreferrer" title="Open ' + p.name + '">' + p.short + '</a>').join('');
+  if (deploys) deploys.innerHTML = PROJECTS.filter(p => p.host).map(p => '<a href="https://' + p.host + '/" target="_blank" rel="noreferrer" title="Open ' + p.name + '">' + p.short + '</a>').join('');
 }
 
 /* ── Reveals, counters, statement scrub ───────────────────────────────── */
